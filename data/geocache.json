@@ -1,4 +1,10 @@
 {
+ "De Bilt|a28": {
+  "straat": "A28",
+  "woonplaats": null,
+  "lat": 52.09292,
+  "lon": 5.19823
+ },
  "De Bilt|achterweteringseweg": {
   "straat": "Achterweteringseweg",
   "woonplaats": "Maartensdijk",
@@ -11,6 +17,7 @@
   "lat": 52.11015,
   "lon": 5.18774
  },
+ "De Bilt|bro": null,
  "De Bilt|copijnlaan": {
   "straat": "Copijnlaan",
   "woonplaats": "Groenekan",
@@ -29,11 +36,24 @@
   "lat": 52.11233,
   "lon": 5.18644
  },
+ "De Bilt|dienstverlening deur openen spoorlaan": {
+  "straat": "Spoorlaan",
+  "woonplaats": "Bilthoven",
+  "lat": 52.12853,
+  "lon": 5.19961
+ },
  "De Bilt|dorpsweg": {
   "straat": "Dorpsweg",
   "woonplaats": "Maartensdijk",
   "lat": 52.15822,
   "lon": 5.18228
+ },
+ "De Bilt|gebouw 24 professor bro": null,
+ "De Bilt|gregoriuslaan": {
+  "straat": "Gregoriuslaan",
+  "woonplaats": "Bilthoven",
+  "lat": 52.13599,
+  "lon": 5.22134
  },
  "De Bilt|jan provostlaan": {
   "straat": "Jan Provostlaan",
@@ -53,11 +73,23 @@
   "lat": 52.15542,
   "lon": 5.11468
  },
+ "De Bilt|kometenlaan": {
+  "straat": "Kometenlaan",
+  "woonplaats": "Bilthoven",
+  "lat": 52.11936,
+  "lon": 5.17965
+ },
  "De Bilt|melkweg": {
   "straat": "Melkweg",
   "woonplaats": "Bilthoven",
   "lat": 52.12184,
   "lon": 5.18518
+ },
+ "De Bilt|meting dr. welfferweg": {
+  "straat": "Dr. Welfferweg",
+  "woonplaats": "Westbroek",
+  "lat": 52.14915,
+  "lon": 5.13523
  },
  "De Bilt|neptunuslaan": {
   "straat": "Neptunuslaan",
@@ -71,17 +103,36 @@
   "lat": 52.13962,
   "lon": 5.16868
  },
+ "De Bilt|nimrodlaan": {
+  "straat": "Nimrodlaan",
+  "woonplaats": "Bilthoven",
+  "lat": 52.12359,
+  "lon": 5.19667
+ },
  "De Bilt|planetenbaan": {
   "straat": "Planetenbaan",
   "woonplaats": "Bilthoven",
   "lat": 52.11888,
   "lon": 5.18211
  },
+ "De Bilt|prinses christinastraat": {
+  "straat": "Prinses Christinastraat",
+  "woonplaats": "Westbroek",
+  "lat": 52.14931,
+  "lon": 5.1257
+ },
  "De Bilt|prinses margrietlaan": {
   "straat": "Prinses Margrietlaan",
   "woonplaats": "Maartensdijk",
   "lat": 52.15529,
   "lon": 5.18049
+ },
+ "De Bilt|professor bro": null,
+ "De Bilt|schorteldoeksesteeg": {
+  "straat": "Schorteldoeksesteeg",
+  "woonplaats": "De Bilt",
+  "lat": 52.09664,
+  "lon": 5.20965
  },
  "De Bilt|stank/hind. lucht vermeerlaan": {
   "straat": "Vermeerlaan",
@@ -95,11 +146,29 @@
   "lat": 52.10256,
   "lon": 5.18399
  },
+ "De Bilt|van der duyn van maasdamweg": {
+  "straat": "Van der Duyn van Maasdamweg",
+  "woonplaats": "De Bilt",
+  "lat": 52.10976,
+  "lon": 5.18823
+ },
  "De Bilt|weegschaal": {
   "straat": "Weegschaal",
   "woonplaats": "Bilthoven",
   "lat": 52.12269,
   "lon": 5.18305
+ },
+ "De Bilt|wolkammerweg": {
+  "straat": "Wolkammerweg",
+  "woonplaats": "Westbroek",
+  "lat": 52.14983,
+  "lon": 5.12265
+ },
+ "Zeist|arnhemse bovenweg": {
+  "straat": "Arnhemse Bovenweg",
+  "woonplaats": "Zeist",
+  "lat": 52.07591,
+  "lon": 5.25512
  },
  "Zeist|dagpauwoog": {
   "straat": "Dagpauwoog",
@@ -112,6 +181,12 @@
   "woonplaats": "Zeist",
   "lat": 52.08305,
   "lon": 5.21813
+ },
+ "Zeist|elandlaan": {
+  "straat": "Elandlaan",
+  "woonplaats": "Den Dolder",
+  "lat": 52.13095,
+  "lon": 5.25327
  },
  "Zeist|gramserweg": {
   "straat": "Gramserweg",
@@ -144,6 +219,12 @@
   "lat": 52.08796,
   "lon": 5.26337
  },
+ "Zeist|laan van vollenhove": {
+  "straat": "Laan van Vollenhove",
+  "woonplaats": "Zeist",
+  "lat": 52.10115,
+  "lon": 5.22523
+ },
  "Zeist|nijenheim": {
   "straat": "Nijenheim",
   "woonplaats": "Zeist",
@@ -155,6 +236,12 @@
   "woonplaats": "Zeist",
   "lat": 52.09366,
   "lon": 5.23033
+ },
+ "Zeist|oude postweg": {
+  "straat": "Oude Postweg",
+  "woonplaats": "Austerlitz",
+  "lat": 52.08039,
+  "lon": 5.31089
  },
  "Zeist|pandarve eetcafe slotlaan": {
   "straat": "Slotlaan",
@@ -174,6 +261,12 @@
   "lat": 52.09182,
   "lon": 5.26073
  },
+ "Zeist|taveernelaan": {
+  "straat": "Taveernelaan",
+  "woonplaats": "Bosch en Duin",
+  "lat": 52.13037,
+  "lon": 5.23978
+ },
  "Zeist|utrechtseweg": {
   "straat": "Utrechtseweg",
   "woonplaats": "Zeist",
@@ -191,6 +284,18 @@
   "woonplaats": "Zeist",
   "lat": 52.07435,
   "lon": 5.25395
+ },
+ "Zeist|vijverhof": {
+  "straat": "Vijverhof",
+  "woonplaats": "Den Dolder",
+  "lat": 52.14856,
+  "lon": 5.243
+ },
+ "Zeist|warande": {
+  "straat": "Warande",
+  "woonplaats": "Zeist",
+  "lat": 52.09755,
+  "lon": 5.22072
  },
  "Zeist|waterlooweg": {
   "straat": "Waterlooweg",

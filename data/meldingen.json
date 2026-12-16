@@ -1,7 +1,327 @@
 {
- "bijgewerkt": "2026-11-08T08:18:04+00:00",
+ "bijgewerkt": "2026-12-16T17:24:03+00:00",
  "bron": "alarmeringen.nl",
  "meldingen": [
+  {
+   "id": "de038af294368f8c",
+   "time": "2026-12-16T14:37:25+00:00",
+   "place": "Zeist",
+   "g": "Zeist",
+   "type": "Reanimatie (assistentie)",
+   "prio": 1,
+   "street": "Laan van Vollenhove",
+   "lat": 52.10115,
+   "lon": 5.22523,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 reanimatie laan van vollenhove zeist 096631",
+   "caps": [
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/zeist/56246021/p2000-ambulance-met-spoed-naar-zeist.html"
+  },
+  {
+   "id": "d893b356f322a110",
+   "time": "2026-12-14T20:38:12+00:00",
+   "place": "Zeist",
+   "g": "Zeist",
+   "type": "Brand voertuig",
+   "prio": 1,
+   "street": "Warande",
+   "lat": 52.09755,
+   "lon": 5.22072,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 br wegvervoer auto warande zeist 096631",
+   "caps": [
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/zeist/56237963/p2000-voertuigbrand-op-warande-in-zeist.html"
+  },
+  {
+   "id": "6b793e9059c8027d",
+   "time": "2026-12-14T03:57:39+00:00",
+   "place": "Zeist",
+   "g": "Zeist",
+   "type": "Brand woning",
+   "prio": 1,
+   "street": "Arnhemse Bovenweg",
+   "lat": 52.07591,
+   "lon": 5.25512,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 br woning flat arnhemse bovenweg zeist 096652",
+   "raw_all": [
+    "p 1 bmd-01 br woning flat arnhemse bovenweg zeist 096652",
+    "p 1 bmd-01 br woning flat arnhemse bovenweg zeist 096631"
+   ],
+   "caps": [
+    "096631",
+    "096652"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/zeist/56233859/p2000-woningbrand-op-arnhemse-bovenweg-in-zeist.html"
+  },
+  {
+   "id": "0c285426ff8f3dbe",
+   "time": "2026-12-12T21:38:52+00:00",
+   "place": "Westbroek",
+   "g": "De Bilt",
+   "type": "Brand woning",
+   "prio": 1,
+   "street": "Prinses Christinastraat",
+   "lat": 52.14931,
+   "lon": 5.1257,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 br woning schoorsteen prinses christinastraat westbroek 094852 091131",
+   "caps": [
+    "094852",
+    "091131"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/westbroek/56228901/p2000-woningbrand-op-prinses-christinastraat-in-westbroek.html"
+  },
+  {
+   "id": "324d3e69154963fb",
+   "time": "2026-12-12T01:35:27+00:00",
+   "place": "Bosch en Duin",
+   "g": "Zeist",
+   "type": "Assistentie ambulance/politie",
+   "prio": 2,
+   "street": "Taveernelaan",
+   "lat": 52.13037,
+   "lon": 5.23978,
+   "precisie": "straat",
+   "raw": "p 2 bmd-01 dienstverlening tilassistentie taveernelaan bosch en duin 096631",
+   "caps": [
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bosch-en-duin/"
+  },
+  {
+   "id": "e3bfd5eda36dcae8",
+   "time": "2026-12-11T07:51:14+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Gaslek / gevaarlijke stof",
+   "prio": 2,
+   "street": "Nimrodlaan",
+   "lat": 52.12359,
+   "lon": 5.19667,
+   "precisie": "straat",
+   "raw": "p 2 bmd-02 ongeval gev. stof gaslekkage buiten nimrodlaan bilthoven 090731 098591",
+   "caps": [
+    "090731",
+    "098591"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "33088559973af5a8",
+   "time": "2026-12-10T15:45:18+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Overig",
+   "prio": 2,
+   "street": "Spoorlaan",
+   "lat": 52.12853,
+   "lon": 5.19961,
+   "precisie": "straat",
+   "raw": "p 2 bmd-02 dienstverlening deur openen spoorlaan bilthoven 090731",
+   "caps": [
+    "090731"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "bc0cc09f861b9be6",
+   "time": "2026-12-09T13:50:07+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Brandgerucht / rookmelding",
+   "prio": 2,
+   "street": "Gregoriuslaan",
+   "lat": 52.13599,
+   "lon": 5.22134,
+   "precisie": "straat",
+   "raw": "p 2 bmd-01 brandgerucht detectie: algemeen zc schutsmantel gregoriuslaan bilthoven 096531",
+   "raw_all": [
+    "p 2 bmd-01 brandgerucht detectie: algemeen zc schutsmantel gregoriuslaan bilthoven 096531",
+    "p 2 bmd-01 nacontrole detectie: algemeen zc schutsmantel gregoriuslaan bilthoven 090731"
+   ],
+   "caps": [
+    "090731",
+    "096531"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "5bebb2ca439d356b",
+   "time": "2026-12-05T20:21:39+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Brandgerucht / rookmelding",
+   "prio": 2,
+   "street": "Bro",
+   "lat": 52.129,
+   "lon": 5.203,
+   "precisie": "plaats",
+   "raw": "p 2 bmd-01 brandgerucht detectie: algemeen nl bilthoven property 9 bv gebouw 24 professor bro bilthoven 091034",
+   "caps": [
+    "091034"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "1880913f53028da4",
+   "time": "2026-12-05T16:25:41+00:00",
+   "place": "De Bilt",
+   "g": "De Bilt",
+   "type": "Assistentie ambulance/politie",
+   "prio": 2,
+   "street": "Van der Duyn van Maasdamweg",
+   "lat": 52.10976,
+   "lon": 5.18823,
+   "precisie": "straat",
+   "raw": "p 2 bmd-01 ass. ambu afhijsen van der duyn van maasdamweg de bilt 096652 090831",
+   "caps": [
+    "096652",
+    "090831"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/"
+  },
+  {
+   "id": "019ad9dba3d6c49c",
+   "time": "2026-12-03T14:47:20+00:00",
+   "place": "Den Dolder",
+   "g": "Zeist",
+   "type": "Brandgerucht / rookmelding",
+   "prio": 2,
+   "street": "Elandlaan",
+   "lat": 52.13095,
+   "lon": 5.25327,
+   "precisie": "straat",
+   "raw": "p 2 bmd-02 brandgerucht detectie: algemeen manutan bv elandlaan den dolder 098031",
+   "caps": [
+    "098031"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/"
+  },
+  {
+   "id": "2d1480b0e0db9cca",
+   "time": "2026-12-02T18:10:50+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Buitenbrand",
+   "prio": 2,
+   "street": "Kometenlaan",
+   "lat": 52.11936,
+   "lon": 5.17965,
+   "precisie": "straat",
+   "raw": "p 2 bmd-05 br container ondergronds kometenlaan bilthoven 090731",
+   "caps": [
+    "090731"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "d4e904e36b145535",
+   "time": "2026-11-18T22:19:03+00:00",
+   "place": "Westbroek",
+   "g": "De Bilt",
+   "type": "Gaslek / gevaarlijke stof",
+   "prio": 1,
+   "street": "Wolkammerweg",
+   "lat": 52.14983,
+   "lon": 5.12265,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 stank/hind. lucht gaslucht binnen wolkammerweg westbroek 091131",
+   "caps": [
+    "091131"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/westbroek/56119608/p2000-gaslucht-op-wolkammerweg-in-westbroek.html"
+  },
+  {
+   "id": "2ba4e710483123c1",
+   "time": "2026-11-16T15:30:24+00:00",
+   "place": "De Bilt",
+   "g": "De Bilt",
+   "type": "Ongeval",
+   "prio": 1,
+   "street": "A28",
+   "lat": 52.09292,
+   "lon": 5.19823,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 ongeval wegvervoer a28 li 3,3 de bilt 090774",
+   "caps": [
+    "090774"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/56108607/p2000-politie-naar-a28-in-de-bilt-voor-ongeval-met-letsel.html"
+  },
+  {
+   "id": "4c6b5e7798ba1ea3",
+   "time": "2026-11-14T18:26:44+00:00",
+   "place": "Den Dolder",
+   "g": "Zeist",
+   "type": "Buitenbrand",
+   "prio": 2,
+   "street": "Vijverhof",
+   "lat": 52.14856,
+   "lon": 5.243,
+   "precisie": "straat",
+   "raw": "p 2 bmd-01 br buiten vijverhof den dolder 096531",
+   "caps": [
+    "096531"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/"
+  },
+  {
+   "id": "4d445db58ec47167",
+   "time": "2026-11-14T01:41:50+00:00",
+   "place": "Austerlitz",
+   "g": "Zeist",
+   "type": "Assistentie ambulance/politie",
+   "prio": 1,
+   "street": "Oude Postweg",
+   "lat": 52.08039,
+   "lon": 5.31089,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 ass. ambu afhijsen oude postweg austerlitz 096652 096631",
+   "caps": [
+    "096652",
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/austerlitz/"
+  },
+  {
+   "id": "f0c0fda118dd5eb0",
+   "time": "2026-11-08T23:38:46+00:00",
+   "place": "Westbroek",
+   "g": "De Bilt",
+   "type": "Stank / hinderlijke lucht",
+   "prio": 2,
+   "street": "Dr. Welfferweg",
+   "lat": 52.14915,
+   "lon": 5.13523,
+   "precisie": "straat",
+   "raw": "p 2 bmd-03 stank/hind. lucht meting dr. welfferweg westbroek 091131",
+   "caps": [
+    "091131"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/westbroek/"
+  },
   {
    "id": "6d3acf37aafcbf2a",
    "time": "2026-11-07T18:29:07+00:00",

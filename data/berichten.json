@@ -1,6 +1,166 @@
 {
  "berichten": [
   {
+   "tekst": "p 1 bmd-01 reanimatie laan van vollenhove zeist 096631",
+   "omschrijving": "Assistentie bij reanimatie op Laan van Vollenhove in Zeist",
+   "tijd": "2026-12-16T14:37:25+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56246021/p2000-ambulance-met-spoed-naar-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 br wegvervoer auto warande zeist 096631",
+   "omschrijving": "Voertuigbrand op Warande in Zeist",
+   "tijd": "2026-12-14T20:38:12+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56237963/p2000-voertuigbrand-op-warande-in-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 br woning flat arnhemse bovenweg zeist 096652",
+   "omschrijving": "Woningbrand op Arnhemse Bovenweg in Zeist",
+   "tijd": "2026-12-14T03:57:39+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56233859/p2000-woningbrand-op-arnhemse-bovenweg-in-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 br woning flat arnhemse bovenweg zeist 096631",
+   "omschrijving": "Woningbrand op Arnhemse Bovenweg in Zeist",
+   "tijd": "2026-12-14T03:57:39+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56233859/p2000-woningbrand-op-arnhemse-bovenweg-in-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 br woning schoorsteen prinses christinastraat westbroek 094852 091131",
+   "omschrijving": "Woningbrand op Prinses Christinastraat in Westbroek",
+   "tijd": "2026-12-12T21:38:52+00:00",
+   "feed": "Westbroek",
+   "link": "https://alarmeringen.nl/utrecht/westbroek/56228901/p2000-woningbrand-op-prinses-christinastraat-in-westbroek.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 dienstverlening tilassistentie taveernelaan bosch en duin 096631",
+   "omschrijving": "Assistentie ambulance op Taveernelaan in Bosch En Duin",
+   "tijd": "2026-12-12T01:35:27+00:00",
+   "feed": "Bosch en Duin",
+   "link": "https://alarmeringen.nl/utrecht/bosch-en-duin/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-02 ongeval gev. stof gaslekkage buiten nimrodlaan bilthoven 090731 098591",
+   "omschrijving": "Gaslek op Nimrodlaan in Bilthoven",
+   "tijd": "2026-12-11T07:51:14+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-02 dienstverlening deur openen spoorlaan bilthoven 090731",
+   "omschrijving": "Brandweer met gepaste spoed naar Spoorlaan in Bilthoven",
+   "tijd": "2026-12-10T15:45:18+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 nacontrole detectie: algemeen zc schutsmantel gregoriuslaan bilthoven 090731",
+   "omschrijving": "Nacontrole op Gregoriuslaan in Bilthoven",
+   "tijd": "2026-12-09T13:52:41+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 brandgerucht detectie: algemeen zc schutsmantel gregoriuslaan bilthoven 096531",
+   "omschrijving": "Brandgerucht op Gregoriuslaan in Bilthoven",
+   "tijd": "2026-12-09T13:50:07+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 3 intrekken alarm brw brandgerucht detectie: algemeen fraterhuis st. jozef schorteldoeksesteeg de bilt",
+   "omschrijving": "Brandgerucht op Schorteldoeksesteeg in De Bilt",
+   "tijd": "2026-12-08T07:24:18+00:00",
+   "feed": "De Bilt",
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 brandgerucht detectie: algemeen nl bilthoven property 9 bv gebouw 24 professor bro bilthoven 091034",
+   "omschrijving": "Brandgerucht in Bilthoven",
+   "tijd": "2026-12-05T20:21:39+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 ass. ambu afhijsen van der duyn van maasdamweg de bilt 096652 090831",
+   "omschrijving": "Assistentie ambulance voor afhijsen patiënt op Van der Duyn van Maasdamweg in De Bilt",
+   "tijd": "2026-12-05T16:25:41+00:00",
+   "feed": "De Bilt",
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-02 brandgerucht detectie: algemeen manutan bv elandlaan den dolder 098031",
+   "omschrijving": "Brandgerucht op Elandlaan in Den Dolder",
+   "tijd": "2026-12-03T14:47:20+00:00",
+   "feed": "Den Dolder",
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-05 br container ondergronds kometenlaan bilthoven 090731",
+   "omschrijving": "Buitenbrand (container) op Kometenlaan in Bilthoven",
+   "tijd": "2026-12-02T18:10:50+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 stank/hind. lucht gaslucht binnen wolkammerweg westbroek 091131",
+   "omschrijving": "Gaslucht op Wolkammerweg in Westbroek",
+   "tijd": "2026-11-18T22:19:03+00:00",
+   "feed": "Westbroek",
+   "link": "https://alarmeringen.nl/utrecht/westbroek/56119608/p2000-gaslucht-op-wolkammerweg-in-westbroek.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 ongeval wegvervoer a28 li 3,3 de bilt 090774",
+   "omschrijving": "Ongeval op A28 in De Bilt",
+   "tijd": "2026-11-16T15:30:24+00:00",
+   "feed": "De Bilt",
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/56108607/p2000-politie-naar-a28-in-de-bilt-voor-ongeval-met-letsel.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 br buiten vijverhof den dolder 096531",
+   "omschrijving": "Buitenbrand op Vijverhof in Den Dolder",
+   "tijd": "2026-11-14T18:26:44+00:00",
+   "feed": "Den Dolder",
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 ass. ambu afhijsen oude postweg austerlitz 096652 096631",
+   "omschrijving": "Assistentie ambulance voor afhijsen patiënt op Oude Postweg in Austerlitz",
+   "tijd": "2026-11-14T01:41:50+00:00",
+   "feed": "Austerlitz",
+   "link": "https://alarmeringen.nl/utrecht/austerlitz/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-03 stank/hind. lucht meting dr. welfferweg westbroek 091131",
+   "omschrijving": "Brandweer met gepaste spoed naar Dr. Welfferweg in Westbroek",
+   "tijd": "2026-11-08T23:38:46+00:00",
+   "feed": "Westbroek",
+   "link": "https://alarmeringen.nl/utrecht/westbroek/",
+   "bron": "rss"
+  },
+  {
    "tekst": "p 2 bmd-08 br container wilhelminapark zeist 095131",
    "omschrijving": "Buitenbrand (container) in Zeist",
    "tijd": "2026-11-07T18:29:07+00:00",
