@@ -79,6 +79,12 @@
   "lat": 52.11936,
   "lon": 5.17965
  },
+ "De Bilt|luid/optisch alarm meting planetenbaan": {
+  "straat": "Planetenbaan",
+  "woonplaats": "Bilthoven",
+  "lat": 52.11888,
+  "lon": 5.18211
+ },
  "De Bilt|melkweg": {
   "straat": "Melkweg",
   "woonplaats": "Bilthoven",
@@ -126,6 +132,12 @@
   "woonplaats": "Maartensdijk",
   "lat": 52.15529,
   "lon": 5.18049
+ },
+ "De Bilt|prof. dr. h.a. lorentzweg": {
+  "straat": "Prof. dr. H.A. Lorentzweg",
+  "woonplaats": "De Bilt",
+  "lat": 52.11142,
+  "lon": 5.17651
  },
  "De Bilt|professor bro": null,
  "De Bilt|schorteldoeksesteeg": {
@@ -188,6 +200,12 @@
   "lat": 52.13095,
   "lon": 5.25327
  },
+ "Zeist|fornheselaan": {
+  "straat": "Fornheselaan",
+  "woonplaats": "Den Dolder",
+  "lat": 52.1415,
+  "lon": 5.24842
+ },
  "Zeist|gramserweg": {
   "straat": "Gramserweg",
   "woonplaats": "Austerlitz",
@@ -199,6 +217,12 @@
   "woonplaats": "Austerlitz",
   "lat": 52.08484,
   "lon": 5.30103
+ },
+ "Zeist|gruttolaan": {
+  "straat": "Gruttolaan",
+  "woonplaats": "Zeist",
+  "lat": 52.08832,
+  "lon": 5.21734
  },
  "Zeist|hezer enghweg": {
   "straat": "Hezer Enghweg",
@@ -266,6 +290,12 @@
   "woonplaats": "Bosch en Duin",
   "lat": 52.13037,
   "lon": 5.23978
+ },
+ "Zeist|tiendweg": {
+  "straat": "Tiendweg",
+  "woonplaats": "Zeist",
+  "lat": 52.06804,
+  "lon": 5.23378
  },
  "Zeist|utrechtseweg": {
   "straat": "Utrechtseweg",

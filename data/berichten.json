@@ -1,6 +1,78 @@
 {
  "berichten": [
   {
+   "tekst": "p 1 bmd-01 br industrie fornheselaan den dolder 096631",
+   "omschrijving": "Industriebrand op Fornheselaan in Den Dolder",
+   "tijd": "2026-12-21T15:15:11+00:00",
+   "feed": "Den Dolder",
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/56269094/p2000-industriebrand-op-fornheselaan-in-den-dolder.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 br industrie fornheselaan den dolder 096531",
+   "omschrijving": "Industriebrand op Fornheselaan in Den Dolder",
+   "tijd": "2026-12-21T15:15:11+00:00",
+   "feed": "Den Dolder",
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/56269094/p2000-industriebrand-op-fornheselaan-in-den-dolder.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-02 ass. ambu tilassistentie akker de bilt 090831",
+   "omschrijving": "Assistentie ambulance op Akker in De Bilt",
+   "tijd": "2026-12-21T14:13:50+00:00",
+   "feed": "De Bilt",
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-01 luid/optisch alarm meting planetenbaan bilthoven 090831",
+   "omschrijving": "Brandweer met spoed naar Planetenbaan in Bilthoven",
+   "tijd": "2026-12-21T04:13:59+00:00",
+   "feed": "Bilthoven",
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-02 ass. ambu afhijsen pleineslaan den dolder 096652 096531",
+   "omschrijving": "Assistentie ambulance voor afhijsen patiënt op Pleineslaan in Den Dolder",
+   "tijd": "2026-12-20T22:37:05+00:00",
+   "feed": "Den Dolder",
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 3 intrekken alarm brw reanimatie tiendweg zeist",
+   "omschrijving": "Assistentie bij reanimatie op Tiendweg in Zeist",
+   "tijd": "2026-12-20T16:26:46+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56264757/p2000-ambulance-met-spoed-naar-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-02 reanimatie tiendweg zeist 090531",
+   "omschrijving": "Assistentie bij reanimatie op Tiendweg in Zeist",
+   "tijd": "2026-12-20T16:25:37+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/56264757/p2000-ambulance-met-spoed-naar-zeist.html",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 2 bmd-02 br container ondergronds gruttolaan zeist 096631",
+   "omschrijving": "Buitenbrand (container) op Gruttolaan in Zeist",
+   "tijd": "2026-12-20T13:22:41+00:00",
+   "feed": "Zeist",
+   "link": "https://alarmeringen.nl/utrecht/zeist/",
+   "bron": "rss"
+  },
+  {
+   "tekst": "p 1 bmd-01 ass. ambu afhijsen prof. dr. h.a. lorentzweg de bilt 094852 090831",
+   "omschrijving": "Assistentie ambulance voor afhijsen patiënt op Prof. dr. H.A. Lorentzweg in De Bilt",
+   "tijd": "2026-12-19T19:53:41+00:00",
+   "feed": "De Bilt",
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/",
+   "bron": "rss"
+  },
+  {
    "tekst": "p 1 bmd-01 reanimatie laan van vollenhove zeist 096631",
    "omschrijving": "Assistentie bij reanimatie op Laan van Vollenhove in Zeist",
    "tijd": "2026-12-16T14:37:25+00:00",

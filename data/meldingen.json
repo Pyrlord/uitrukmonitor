@@ -1,7 +1,144 @@
 {
- "bijgewerkt": "2026-12-16T17:24:03+00:00",
+ "bijgewerkt": "2026-12-23T07:45:40+00:00",
  "bron": "alarmeringen.nl",
  "meldingen": [
+  {
+   "id": "0b4453b3342dfff9",
+   "time": "2026-12-21T15:15:11+00:00",
+   "place": "Den Dolder",
+   "g": "Zeist",
+   "type": "Brand gebouw",
+   "prio": 1,
+   "street": "Fornheselaan",
+   "lat": 52.1415,
+   "lon": 5.24842,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 br industrie fornheselaan den dolder 096631",
+   "raw_all": [
+    "p 1 bmd-01 br industrie fornheselaan den dolder 096631",
+    "p 1 bmd-01 br industrie fornheselaan den dolder 096531"
+   ],
+   "caps": [
+    "096531",
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/56269094/p2000-industriebrand-op-fornheselaan-in-den-dolder.html"
+  },
+  {
+   "id": "3cd7c6c8de19d104",
+   "time": "2026-12-21T14:13:50+00:00",
+   "place": "De Bilt",
+   "g": "De Bilt",
+   "type": "Assistentie ambulance/politie",
+   "prio": 1,
+   "street": "Akker",
+   "lat": 52.11015,
+   "lon": 5.18774,
+   "precisie": "straat",
+   "raw": "p 1 bmd-02 ass. ambu tilassistentie akker de bilt 090831",
+   "caps": [
+    "090831"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/"
+  },
+  {
+   "id": "c36771d050afc88d",
+   "time": "2026-12-21T04:13:59+00:00",
+   "place": "Bilthoven",
+   "g": "De Bilt",
+   "type": "Overig",
+   "prio": 2,
+   "street": "Planetenbaan",
+   "lat": 52.11888,
+   "lon": 5.18211,
+   "precisie": "straat",
+   "raw": "p 2 bmd-01 luid/optisch alarm meting planetenbaan bilthoven 090831",
+   "caps": [
+    "090831"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/bilthoven/"
+  },
+  {
+   "id": "6bd0db7fecc65afe",
+   "time": "2026-12-20T22:37:05+00:00",
+   "place": "Den Dolder",
+   "g": "Zeist",
+   "type": "Assistentie ambulance/politie",
+   "prio": 1,
+   "street": "Pleineslaan",
+   "lat": 52.14275,
+   "lon": 5.23542,
+   "precisie": "straat",
+   "raw": "p 1 bmd-02 ass. ambu afhijsen pleineslaan den dolder 096652 096531",
+   "caps": [
+    "096652",
+    "096531"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/den-dolder/"
+  },
+  {
+   "id": "0c5a50e744fce79c",
+   "time": "2026-12-20T16:25:37+00:00",
+   "place": "Zeist",
+   "g": "Zeist",
+   "type": "Reanimatie (assistentie)",
+   "prio": 1,
+   "street": "Tiendweg",
+   "lat": 52.06804,
+   "lon": 5.23378,
+   "precisie": "straat",
+   "raw": "p 1 bmd-02 reanimatie tiendweg zeist 090531",
+   "raw_all": [
+    "p 1 bmd-02 reanimatie tiendweg zeist 090531",
+    "p 3 intrekken alarm brw reanimatie tiendweg zeist"
+   ],
+   "caps": [
+    "090531"
+   ],
+   "ingetrokken": true,
+   "link": "https://alarmeringen.nl/utrecht/zeist/56264757/p2000-ambulance-met-spoed-naar-zeist.html"
+  },
+  {
+   "id": "2fa7ece334337c7d",
+   "time": "2026-12-20T13:22:41+00:00",
+   "place": "Zeist",
+   "g": "Zeist",
+   "type": "Buitenbrand",
+   "prio": 2,
+   "street": "Gruttolaan",
+   "lat": 52.08832,
+   "lon": 5.21734,
+   "precisie": "straat",
+   "raw": "p 2 bmd-02 br container ondergronds gruttolaan zeist 096631",
+   "caps": [
+    "096631"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/zeist/"
+  },
+  {
+   "id": "b68f53d71b3f721c",
+   "time": "2026-12-19T19:53:41+00:00",
+   "place": "De Bilt",
+   "g": "De Bilt",
+   "type": "Assistentie ambulance/politie",
+   "prio": 1,
+   "street": "Prof. dr. H.A. Lorentzweg",
+   "lat": 52.11142,
+   "lon": 5.17651,
+   "precisie": "straat",
+   "raw": "p 1 bmd-01 ass. ambu afhijsen prof. dr. h.a. lorentzweg de bilt 094852 090831",
+   "caps": [
+    "094852",
+    "090831"
+   ],
+   "ingetrokken": false,
+   "link": "https://alarmeringen.nl/utrecht/de-bilt/"
+  },
   {
    "id": "de038af294368f8c",
    "time": "2026-12-16T14:37:25+00:00",
